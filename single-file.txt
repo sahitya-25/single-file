@@ -1,0 +1,100 @@
+1)
+a)console.log(`5 + 7 = ${5 + 7}`);
+b)const multi = `Line 1
+Line 2
+Line 3`;
+console.log(multi);
+c)const firstName = "John";
+const lastName = "Doe";
+console.log(`${firstName} ${lastName}`);
+2)
+a)const square = n => n * n;
+b)const obj = {
+  value: 50,
+  test: () => console.log(this.value)
+};
+obj.test(); 
+c)const obj = {
+  value: 50,
+  test() {
+    console.log(this.value);
+  }
+};
+obj.test();
+3)
+a)const product = { name: "Pen", price: 10 };
+const copy = { ...product };
+b)const a = { x: 1 };
+const b = { y: 2 };
+
+const merged = { ...a, ...b };
+c)function maxValue(...nums) {
+  return Math.max(...nums);
+}
+4)
+a)const arr = [10, 20, 30];
+const [a, b] = arr;
+b)const laptop = { brand: "Dell", ram: "8GB" };
+const { brand } = laptop;
+c)const info = {};
+console.log(info?.user?.email); 
+5)
+a)for (var i = 0; i < 3; i++) {}
+console.log(i); 
+b)for (let j = 0; j < 3; j++) {}
+console.log(j); 
+6)
+a)let speed = kmph > 60 ? "Fast" : "Normal";
+b)console.log(age >= 18 ? "Adult" : "Minor");
+c)const result =
+  n > 0 ? "Positive" :
+  n === 0 ? "Zero" :
+  "Negative";
+
+7)
+a)const nums = [1, 2, 3];
+const updated = [...nums, 4, 5];
+b)const a = ["x", "y"];
+const b = ["z"];
+
+const combined = [...a, ...b];
+c)function printNames(...names) {
+  return names;
+}
+
+console.log(printNames("A","B","C")); 
+8)
+a)const user = { id: 101, status: "active" };
+const { id, status } = user;
+b)const id = 101;
+const role = "admin";
+
+const userObj = { id, role };
+c)const name = "Max";
+
+const obj = {
+  name,
+  greet() {
+    return `Hello ${name}`;
+  }
+};
+9)
+a)console.log(`Today's date is ${new Date().toDateString()}`);
+b)console.log(`Hello ${name}, your score is ${score}/100`);
+10)
+a)const add = (a, b) => a + b;
+b)const isAdult = age => age >= 18;
+c)const double = n => n * 2;
+11)
+a)const clone = [...arr];
+b)const updatedArr = [100, ...arr];
+c)const obj1 = { a: 1, x: 10 };
+const obj2 = { b: 2, x: 50 };
+
+const mergedObj = { ...obj1, ...obj2 }; 
+12)
+a)console.log(user?.address?.city);
+b)console.log(user?.job?.title); // undefined
+c)const student = {};
+
+console.log(student.details?.marks?.math); 
